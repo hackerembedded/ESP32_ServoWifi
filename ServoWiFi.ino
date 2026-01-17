@@ -6,8 +6,8 @@
 // 1. WiFi & Server Setup
 // ----------------------
 // IMPORTANT: Update with your network credentials
-const char* ssid = "Montanari";
-const char* password = "7815658654";
+const char* ssid = "SSID";
+const char* password = "password";
 
 WebServer server(80);
 
